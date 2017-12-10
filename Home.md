@@ -1,0 +1,2 @@
+Welcome to the weedman-bot wiki!
+!don (https://streamjar.tv/tip/Mj420weedman This is for so i can get my new born baby stuff that is all the donations are for but you dont have to donate if you dont want to its ok) 
